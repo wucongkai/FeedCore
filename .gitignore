@@ -1,0 +1,29 @@
+.DS_Store
+apps/api/uploads/*
+
+# Local tools, IDE settings, and runtime data
+.idea/
+.runtime/
+.tools/
+*.log
+*.pid
+
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+*.exe
+*.test
+coverage.out
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Documentation
+docs/
+openspec/
